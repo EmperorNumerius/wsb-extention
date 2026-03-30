@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "WAN Show Bingo Live",
+  "version": "1.0.0",
+  "description": "A lightweight Chrome extension to play WAN Show bingo during the show and receive live notifications.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Play WAN Show Bingo"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "permissions": [
+    "storage",
+    "notifications",
+    "alarms",
+    "sidePanel"
+  ],
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  }
+}
